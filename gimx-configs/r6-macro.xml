@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <controller id="1" dpi="12000" type="Sixaxis">
+    <configuration id="1">
+      <trigger id="PS5_R2" name="Shoot" mode="pull">
+        <button id="PS5_R2"/>
+        <macro>
+          <repeat>10</repeat>
+          <button id="PS5_R2"/>
+          <axis id="PS5_RIGHT_Y" value="-2000"/>
+        </macro>
+      </trigger>
+      <trigger id="PS5_CIRCLE" name="CrouchSpam" mode="toggle">
+        <button id="PS5_CIRCLE"/>
+        <macro>
+          <repeat>100</repeat>
+          <button id="PS5_CIRCLE"/>
+          <wait>150</wait>
+        </macro>
+      </trigger>
+      <trigger id="PS5_SQUARE" name="QuickPeek" mode="toggle">
+        <button id="PS5_SQUARE"/>
+        <macro>
+          <repeat>2</repeat>
+          <button id="PS5_L1"/>
+          <wait>100</wait>
+          <button id="PS5_CIRCLE"/>
+          <wait>100</wait>
+          <button id="PS5_CIRCLE"/>
+        </macro>
+      </trigger>
+    </configuration>
+  </controller>
+</root>
